@@ -1,6 +1,6 @@
 {
   "as_of_date": "2026-12-03",
-  "generated_at": "2026-12-03T21:25:15.338955+00:00",
+  "generated_at": "2026-12-04T10:58:57.068352+00:00",
   "data_through_date": "2026-12-03",
   "regime": "turbulent",
   "transition_risk": 0.0009,
@@ -23,7 +23,7 @@
     {
       "feature": "drawdown_pct_504d",
       "plain_label": "Drawdown relative to 2-year history",
-      "importance": 0.177306
+      "importance": 0.177223
     },
     {
       "feature": "emv_lag_5d",
