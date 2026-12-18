@@ -1,0 +1,45 @@
+{
+  "as_of_date": "2026-12-16",
+  "generated_at": "2026-12-18T01:18:24.388017+00:00",
+  "data_through_date": "2026-12-16",
+  "regime": "turbulent",
+  "transition_risk": 0.0009,
+  "prob_calm": 0.0,
+  "prob_elevated": 0.0,
+  "prob_turbulent": 1.0,
+  "vix_level": 23.77,
+  "trend": "downtrend",
+  "top_drivers": [
+    {
+      "feature": "drawdown_pct_504d",
+      "plain_label": "Drawdown relative to 2-year history",
+      "importance": 0.193744
+    },
+    {
+      "feature": "vix_zscore_252d",
+      "plain_label": "VIX z-score (1-year)",
+      "importance": 0.190125
+    },
+    {
+      "feature": "emv_lag_5d",
+      "plain_label": "emv_lag_5d",
+      "importance": 0.171391
+    },
+    {
+      "feature": "emv_level",
+      "plain_label": "Equity market volatility index",
+      "importance": 0.103222
+    },
+    {
+      "feature": "emv_lag_20d",
+      "plain_label": "emv_lag_20d",
+      "importance": 0.079831
+    }
+  ],
+  "model_version": {
+    "transition_model": "xgb_transition",
+    "transition_trained_as_of": "2026-05-23T05:55:41.428754+00:00",
+    "regime_model": "xgb_regime",
+    "regime_trained_as_of": "2026-05-23T05:54:24.300852+00:00"
+  }
+}
