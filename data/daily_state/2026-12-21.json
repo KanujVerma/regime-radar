@@ -1,39 +1,39 @@
 {
   "as_of_date": "2026-12-21",
-  "generated_at": "2026-12-22T03:10:31.877869+00:00",
+  "generated_at": "2026-12-23T02:01:58.549817+00:00",
   "data_through_date": "2026-12-21",
   "regime": "turbulent",
   "transition_risk": 0.0009,
-  "prob_calm": 0.0,
-  "prob_elevated": 0.0081,
-  "prob_turbulent": 0.9919,
-  "vix_level": 17.39,
+  "prob_calm": 0.0005,
+  "prob_elevated": 0.1214,
+  "prob_turbulent": 0.8781,
+  "vix_level": 17.0,
   "trend": "neutral",
   "top_drivers": [
     {
       "feature": "drawdown_pct_504d",
       "plain_label": "Drawdown relative to 2-year history",
-      "importance": 0.172682
-    },
-    {
-      "feature": "vix_zscore_252d",
-      "plain_label": "VIX z-score (1-year)",
-      "importance": 0.108038
+      "importance": 0.197461
     },
     {
       "feature": "vix_pct_504d",
       "plain_label": "VIX relative to 2-year history",
-      "importance": 0.093662
+      "importance": 0.107877
     },
     {
       "feature": "emv_lag_5d",
       "plain_label": "emv_lag_5d",
-      "importance": 0.07176
+      "importance": 0.071227
+    },
+    {
+      "feature": "vix_chg_1d",
+      "plain_label": "VIX 1-day change",
+      "importance": 0.044226
     },
     {
       "feature": "emv_lag_20d",
       "plain_label": "emv_lag_20d",
-      "importance": 0.056868
+      "importance": 0.042465
     }
   ],
   "model_version": {
