@@ -1,0 +1,45 @@
+{
+  "as_of_date": "2026-12-23",
+  "generated_at": "2026-12-25T02:17:48.932140+00:00",
+  "data_through_date": "2026-12-23",
+  "regime": "elevated",
+  "transition_risk": 0.0009,
+  "prob_calm": 0.0013,
+  "prob_elevated": 0.785,
+  "prob_turbulent": 0.2137,
+  "vix_level": 15.68,
+  "trend": "neutral",
+  "top_drivers": [
+    {
+      "feature": "vix_pct_504d",
+      "plain_label": "VIX relative to 2-year history",
+      "importance": 0.439911
+    },
+    {
+      "feature": "drawdown_pct_504d",
+      "plain_label": "Drawdown relative to 2-year history",
+      "importance": 0.311524
+    },
+    {
+      "feature": "emv_lag_5d",
+      "plain_label": "emv_lag_5d",
+      "importance": 0.030035
+    },
+    {
+      "feature": "vix_chg_1d",
+      "plain_label": "VIX 1-day change",
+      "importance": 0.026997
+    },
+    {
+      "feature": "emv_lag_20d",
+      "plain_label": "emv_lag_20d",
+      "importance": 0.024172
+    }
+  ],
+  "model_version": {
+    "transition_model": "xgb_transition",
+    "transition_trained_as_of": "2026-05-23T05:55:41.428754+00:00",
+    "regime_model": "xgb_regime",
+    "regime_trained_as_of": "2026-05-23T05:54:24.300852+00:00"
+  }
+}
